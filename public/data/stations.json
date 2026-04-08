@@ -1,0 +1,44 @@
+{
+  "stations": [
+    {
+      "code": "NDLS",
+      "name": "New Delhi",
+      "state": "Delhi"
+    },
+    {
+      "code": "BCT",
+      "name": "Mumbai",
+      "state": "Maharashtra"
+    },
+    {
+      "code": "CST",
+      "name": "Mumbai Central",
+      "state": "Maharashtra"
+    },
+    {
+      "code": "CSTM",
+      "name": "Chhatrapati Shivaji Terminus",
+      "state": "Maharashtra"
+    },
+    {
+      "code": "BRC",
+      "name": "Baroda",
+      "state": "Gujarat"
+    },
+    {
+      "code": "BPL",
+      "name": "Bhopal Junction",
+      "state": "Madhya Pradesh"
+    },
+    {
+      "code": "BNG",
+      "name": "Bangalore",
+      "state": "Karnataka"
+    },
+    {
+      "code": "HYD",
+      "name": "Hyderabad",
+      "state": "Telangana"
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "trains": [
+    {
+      "number": "12951",
+      "name": "Mumbai Rajdhani",
+      "fromCode": "NDLS",
+      "fromCity": "New Delhi",
+      "toCode": "BCT",
+      "toCity": "Mumbai Central",
+      "departure": "16:55",
+      "arrival": "08:10",
+      "durationMinutes": 915,
+      "runningDays": ["M", "T", "W", "T", "F", "S", "S"],
+      "rating": 4.5,
+      "type": "Superfast",
+      "classPrices": {
+        "1A": 3265,
+        "2A": 1865,
+        "3A": 665,
+        "SL": 565
+      }
+    },
+    {
+      "number": "22121",
+      "name": "LTT Superfast",
+      "fromCode": "NDLS",
+      "fromCity": "New Delhi",
+      "toCode": "LTT",
+      "toCity": "Mumbai LTT",
+      "departure": "20:10",
+      "arrival": "11:30",
+      "durationMinutes": 920,
+      "runningDays": ["M", "T", "W", "T", "F", "S", "S"],
+      "rating": 4.3,
+      "type": "Superfast",
+      "classPrices": {
+        "2S": 450,
+        "3A": 1060,
+        "SL": 915
+      }
+    },
+    {
+      "number": "12259",
+      "name": "Duronto Express",
+      "fromCode": "NDLS",
+      "fromCity": "New Delhi",
+      "toCode": "BCT",
+      "toCity": "Mumbai Central",
+      "departure": "22:45",
+      "arrival": "10:05",
+      "durationMinutes": 680,
+      "runningDays": ["M", "T", "W", "T", "F", "S", "S"],
+      "rating": 4.7,
+      "type": "Duronto",
+      "classPrices": {
+        "1A": 3550,
+        "2A": 2060,
+        "3A": 1400
+      }
+    },
+    {
+      "number": "12302",
+      "name": "Howrah Rajdhani",
+      "fromCode": "NDLS",
+      "fromCity": "New Delhi",
+      "toCode": "HWH",
+      "toCity": "Kolkata",
+      "departure": "16:50",
+      "arrival": "10:05",
+      "durationMinutes": 1035,
+      "runningDays": ["M", "T", "W", "T", "F", "S", "S"],
+      "rating": 4.6,
+      "type": "Rajdhani",
+      "classPrices": {
+        "1A": 3650,
+        "2A": 2100,
+        "3A": 1520,
+        "SL": 910
+      }
+    },
+    {
+      "number": "12314",
+      "name": "Sealdah Duronto",
+      "fromCode": "NDLS",
+      "fromCity": "New Delhi",
+      "toCode": "SDAH",
+      "toCity": "Kolkata",
+      "departure": "22:10",
+      "arrival": "15:40",
+      "durationMinutes": 1050,
+      "runningDays": ["M", "T", "W", "T", "F", "S", "S"],
+      "rating": 4.2,
+      "type": "Duronto",
+      "classPrices": {
+        "2A": 1880,
+        "3A": 1290,
+        "SL": 805
+      }
+    },
+    {
+      "number": "22625",
+      "name": "SBC Chennai Double Decker",
+      "fromCode": "SBC",
+      "fromCity": "Bangalore",
+      "toCode": "MAS",
+      "toCity": "Chennai",
+      "departure": "06:00",
+      "arrival": "11:40",
+      "durationMinutes": 340,
+      "runningDays": ["M", "T", "W", "T", "F", "S", "S"],
+      "rating": 4.1,
+      "type": "Express",
+      "classPrices": {
+        "2S": 320,
+        "3A": 860
+      }
+    },
+    {
+      "number": "12610",
+      "name": "Bangalore Mail",
+      "fromCode": "SBC",
+      "fromCity": "Bangalore",
+      "toCode": "MAS",
+      "toCity": "Chennai",
+      "departure": "22:35",
+      "arrival": "05:30",
+      "durationMinutes": 415,
+      "runningDays": ["M", "T", "W", "T", "F", "S", "S"],
+      "rating": 4.4,
+      "type": "Superfast",
+      "classPrices": {
+        "1A": 1850,
+        "2A": 1290,
+        "3A": 980,
+        "SL": 505
+      }
+    },
+    {
+      "number": "11008",
+      "name": "Deccan Express",
+      "fromCode": "CSTM",
+      "fromCity": "Mumbai",
+      "toCode": "PUNE",
+      "toCity": "Pune",
+      "departure": "07:00",
+      "arrival": "10:25",
+      "durationMinutes": 205,
+      "runningDays": ["M", "T", "W", "T", "F", "S", "S"],
+      "rating": 4.0,
+      "type": "Express",
+      "classPrices": {
+        "2S": 180,
+        "3A": 720,
+        "SL": 380
+      }
+    },
+    {
+      "number": "12124",
+      "name": "Deccan Queen",
+      "fromCode": "CSTM",
+      "fromCity": "Mumbai",
+      "toCode": "PUNE",
+      "toCity": "Pune",
+      "departure": "17:10",
+      "arrival": "20:25",
+      "durationMinutes": 195,
+      "runningDays": ["M", "T", "W", "T", "F", "S", "S"],
+      "rating": 4.8,
+      "type": "Superfast",
+      "classPrices": {
+        "2S": 210,
+        "3A": 790,
+        "SL": 410
+      }
+    },
+    {
+      "number": "12925",
+      "name": "Paschim Express",
+      "fromCode": "NDLS",
+      "fromCity": "New Delhi",
+      "toCode": "BRC",
+      "toCity": "Baroda",
+      "departure": "11:05",
+      "arrival": "01:55",
+      "durationMinutes": 890,
+      "runningDays": ["M", "T", "W", "T", "F", "S", "S"],
+      "rating": 4.1,
+      "type": "Express",
+      "classPrices": {
+        "1A": 2860,
+        "2A": 1710,
+        "3A": 1250,
+        "SL": 680
+      }
+    },
+    {
+      "number": "12649",
+      "name": "Karnataka Sampark Kranti",
+      "fromCode": "NDLS",
+      "fromCity": "New Delhi",
+      "toCode": "SBC",
+      "toCity": "Bangalore",
+      "departure": "08:20",
+      "arrival": "05:40",
+      "durationMinutes": 1280,
+      "runningDays": ["M", "T", "W", "T", "F", "S", "S"],
+      "rating": 4.2,
+      "type": "Superfast",
+      "classPrices": {
+        "1A": 4100,
+        "2A": 2440,
+        "3A": 1650,
+        "SL": 930
+      }
+    },
+    {
+      "number": "12724",
+      "name": "Telangana Express",
+      "fromCode": "NDLS",
+      "fromCity": "New Delhi",
+      "toCode": "HYD",
+      "toCity": "Hyderabad",
+      "departure": "16:00",
+      "arrival": "18:30",
+      "durationMinutes": 1590,
+      "runningDays": ["M", "T", "W", "T", "F", "S", "S"],
+      "rating": 4.0,
+      "type": "Express",
+      "classPrices": {
+        "2A": 2290,
+        "3A": 1545,
+        "SL": 890
+      }
+    }
+  ]
+}

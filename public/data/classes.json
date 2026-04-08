@@ -1,0 +1,28 @@
+{
+  "classes": [
+    {
+      "id": "all",
+      "name": "All Classes"
+    },
+    {
+      "id": "ac_first",
+      "name": "AC First Class"
+    },
+    {
+      "id": "ac_2_tier",
+      "name": "AC 2 Tier"
+    },
+    {
+      "id": "ac_3_tier",
+      "name": "AC 3 Tier"
+    },
+    {
+      "id": "sleeper",
+      "name": "Sleeper"
+    },
+    {
+      "id": "general",
+      "name": "General"
+    }
+  ]
+}

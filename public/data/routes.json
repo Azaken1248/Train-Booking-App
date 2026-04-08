@@ -1,0 +1,32 @@
+{
+  "routes": [
+    {
+      "from": "Delhi",
+      "to": "Mumbai",
+      "fromCode": "NDLS",
+      "toCode": "BCT",
+      "count": 2
+    },
+    {
+      "from": "Delhi",
+      "to": "Kolkata",
+      "fromCode": "NDLS",
+      "toCode": "HWH",
+      "count": 1
+    },
+    {
+      "from": "Bangalore",
+      "to": "Chennai",
+      "fromCode": "SBC",
+      "toCode": "MAS",
+      "count": 2
+    },
+    {
+      "from": "Mumbai",
+      "to": "Pune",
+      "fromCode": "CSTM",
+      "toCode": "PUNE",
+      "count": 2
+    }
+  ]
+}
